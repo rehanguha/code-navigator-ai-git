@@ -56,24 +56,21 @@ export function ChatProvider({ children }: { children: ReactNode }) {
 
       setIsTyping(true);
 
-      let assistantMessageIndex: number | null = null;
+      // Add initial AI message with empty content
+      setMessages((prev) => [...prev, { role: 'ai', content: '', timestamp: Date.now() }]);
 
-      streamController.current = apiService.streamChat(
+      const controller = apiService.streamChat(
         repoName,
         sessionIdRef.current,
         query,
         AI_MODE_MAP[mode] || 'medium',
         (chunk) => {
           setMessages((prev) => {
-            if (assistantMessageIndex === null) {
-              assistantMessageIndex = prev.length;
-              return [...prev, { role: 'ai', content: chunk, timestamp: Date.now() }];
-            }
             const next = [...prev];
-            next[assistantMessageIndex] = {
-              ...next[assistantMessageIndex],
-              content: next[assistantMessageIndex].content + chunk,
-            };
+            const last = next[next.length - 1];
+            if (last && last.role === 'ai') {
+              next[next.length - 1] = { ...last, content: last.content + chunk };
+            }
             return next;
           });
         },
@@ -82,19 +79,17 @@ export function ChatProvider({ children }: { children: ReactNode }) {
         },
         (error) => {
           setMessages((prev) => {
-            if (assistantMessageIndex === null) {
-              return [...prev, { role: 'system', content: `Error: ${error}`, timestamp: Date.now() }];
-            }
             const next = [...prev];
-            next[assistantMessageIndex] = {
-              ...next[assistantMessageIndex],
-              content: next[assistantMessageIndex].content + `\n\n[Stream ended with error: ${error}]`,
-            };
+            const last = next[next.length - 1];
+            if (last && last.role === 'ai') {
+              next[next.length - 1] = { ...last, content: last.content + `\n\n[Stream ended with error: ${error}]` };
+            }
             return next;
           });
           setIsTyping(false);
         }
       );
+      streamController.current = controller;
     },
     [repoName]
   );

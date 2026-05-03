@@ -26,8 +26,8 @@ const TopBar = ({ onToggleChat, onToggleExplorer }: TopBarProps) => {
     else setRepoLabel(null);
   }, [repoName]);
 
-  const handleAction = (prompt: string) => {
-    sendAction(prompt);
+  const handleAction = async (prompt: string) => {
+    await sendAction(prompt);
   };
 
   const statusColor = status === 'connected' ? 'var(--success-color)' : status === 'disconnected' ? 'var(--error-color)' : 'var(--text-secondary)';

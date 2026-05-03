@@ -1,9 +1,13 @@
-import { createContext, useContext, useState, type ReactNode } from 'react';
+import { createContext, useContext, useState, useCallback, type ReactNode } from 'react';
 import type { FileNode } from '../types';
 
 type FileContextType = {
   fileTree: FileNode | null;
+  processedFileTree: FileNode | null;
+  viewMode: 'input' | 'processed';
   setFileTree: (tree: FileNode | null) => void;
+  setProcessedFileTree: (tree: FileNode | null) => void;
+  setViewMode: (mode: 'input' | 'processed') => void;
   openFiles: FileNode[];
   activeFile: FileNode | null;
   openFile: (file: FileNode) => Promise<void>;
@@ -16,6 +20,8 @@ const FileContext = createContext<FileContextType | undefined>(undefined);
 
 export const FileProvider = ({ children }: { children: ReactNode }) => {
   const [fileTree, setFileTree] = useState<FileNode | null>(null);
+  const [processedFileTree, setProcessedFileTree] = useState<FileNode | null>(null);
+  const [viewMode, setViewMode] = useState<'input' | 'processed'>('input');
   const [openFiles, setOpenFiles] = useState<FileNode[]>([]);
   const [activeFile, setActiveFile] = useState<FileNode | null>(null);
 
@@ -59,13 +65,16 @@ export const FileProvider = ({ children }: { children: ReactNode }) => {
 
   const resetWorkspace = () => {
     setFileTree(null);
+    setProcessedFileTree(null);
+    setViewMode('input');
     setOpenFiles([]);
     setActiveFile(null);
   };
 
   return (
     <FileContext.Provider value={{
-      fileTree, setFileTree, openFiles, activeFile, openFile, closeFile, setActiveFile, resetWorkspace
+      fileTree, processedFileTree, viewMode, setFileTree, setProcessedFileTree, setViewMode,
+      openFiles, activeFile, openFile, closeFile, setActiveFile, resetWorkspace
     }}>
       {children}
     </FileContext.Provider>

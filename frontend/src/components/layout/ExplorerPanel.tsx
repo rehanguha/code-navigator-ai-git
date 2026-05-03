@@ -271,28 +271,31 @@ const TechDebtPanel = () => {
 };
 
 const ExplorerPanel = () => {
-  const { fileTree, setFileTree, activeFile } = useFiles();
+  const { fileTree, processedFileTree, viewMode, setFileTree, setProcessedFileTree, setViewMode, activeFile } = useFiles();
   const [collapseKey, setCollapseKey] = useState(0);
 
+  const currentTree = viewMode === 'input' ? fileTree : processedFileTree;
+  const setCurrentTree = viewMode === 'input' ? setFileTree : setProcessedFileTree;
+
   const handleNewFile = () => {
-    if (!fileTree) return;
+    if (!currentTree) return;
     const name = window.prompt('New file name:');
     if (!name) return;
-    const newFile: FileNode = { name, type: 'file', path: `${fileTree.path}/${name}`, content: '' };
-    setFileTree({ ...fileTree, children: [...(fileTree.children || []), newFile] });
+    const newFile: FileNode = { name, type: 'file', path: `${currentTree.path}/${name}`, content: '' };
+    setCurrentTree({ ...currentTree, children: [...(currentTree.children || []), newFile] });
   };
 
   const handleNewFolder = () => {
-    if (!fileTree) return;
+    if (!currentTree) return;
     const name = window.prompt('New folder name:');
     if (!name) return;
-    const newFolder: FileNode = { name, type: 'folder', path: `${fileTree.path}/${name}`, children: [] };
-    setFileTree({ ...fileTree, children: [...(fileTree.children || []), newFolder] });
+    const newFolder: FileNode = { name, type: 'folder', path: `${currentTree.path}/${name}`, children: [] };
+    setCurrentTree({ ...currentTree, children: [...(currentTree.children || []), newFolder] });
   };
 
   const handleRefresh = useCallback(() => {
-    if (fileTree) setFileTree({ ...fileTree });
-  }, [fileTree, setFileTree]);
+    if (currentTree) setCurrentTree({ ...currentTree });
+  }, [currentTree, setCurrentTree]);
 
   const handleCollapseAll = () => {
     globalCollapseKey++;
@@ -311,15 +314,54 @@ const ExplorerPanel = () => {
     </button>
   );
 
+  // Get current tree based on view mode
+  const currentTree = viewMode === 'input' ? fileTree : processedFileTree;
+  const currentLabel = viewMode === 'input' ? (fileTree?.name || 'Input Files') : (processedFileTree?.name || 'Processed Files');
+
   return (
     <div className="premium-panel" style={{ height: '100%', display: 'flex', flexDirection: 'column' }}>
       <PanelGroup direction="vertical">
         {/* Panel 1: File Tree */}
         <Panel defaultSize={50} minSize={20} style={{ display: 'flex', flexDirection: 'column' }}>
           <div style={{ padding: '10px 12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid var(--border-color)', backgroundColor: 'var(--bg-header)', flexShrink: 0 }}>
-            <span style={{ fontSize: '11px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.8px', color: 'var(--text-secondary)' }}>
-              {fileTree?.name || 'Explorer'}
-            </span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <span style={{ fontSize: '11px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.8px', color: 'var(--text-secondary)' }}>
+                {currentLabel}
+              </span>
+              {/* View Mode Toggle */}
+              <div style={{ display: 'flex', borderRadius: '6px', border: '1px solid var(--border-color)', overflow: 'hidden' }}>
+                <button
+                  onClick={() => setViewMode('input')}
+                  style={{
+                    padding: '2px 8px',
+                    fontSize: '10px',
+                    fontWeight: 600,
+                    border: 'none',
+                    backgroundColor: viewMode === 'input' ? 'var(--accent-color)' : 'transparent',
+                    color: viewMode === 'input' ? '#fff' : 'var(--text-secondary)',
+                    cursor: 'pointer',
+                    transition: 'all 0.15s ease',
+                  }}
+                >
+                  Input
+                </button>
+                <button
+                  onClick={() => setViewMode('processed')}
+                  style={{
+                    padding: '2px 8px',
+                    fontSize: '10px',
+                    fontWeight: 600,
+                    border: 'none',
+                    backgroundColor: viewMode === 'processed' ? 'var(--accent-color)' : 'transparent',
+                    color: viewMode === 'processed' ? '#fff' : 'var(--text-secondary)',
+                    cursor: 'pointer',
+                    transition: 'all 0.15s ease',
+                  }}
+                >
+                  Processed
+                </button>
+              </div>
+            </div>
             <div style={{ display: 'flex', gap: '2px' }}>
               {iconBtn(handleNewFile, FilePlus, 'New File')}
               {iconBtn(handleNewFolder, FolderPlus, 'New Folder')}
@@ -329,11 +371,11 @@ const ExplorerPanel = () => {
           </div>
 
           <div style={{ paddingTop: '6px', overflowY: 'auto', flex: 1 }}>
-            {fileTree ? (
-              <FileTreeItem node={fileTree} collapseKey={collapseKey} />
+            {currentTree ? (
+              <FileTreeItem node={currentTree} collapseKey={collapseKey} />
             ) : (
               <div style={{ padding: '20px', fontSize: '13px', color: 'var(--text-secondary)', textAlign: 'center' }}>
-                No codebase loaded.
+                {viewMode === 'input' ? 'No input files loaded.' : 'No processed files yet. Run "Add Comments" first.'}
               </div>
             )}
           </div>
