@@ -959,7 +959,7 @@ def export_graph_report(store: GraphStore):
     report = graph_to_context(store)
     out    = Path(GRAPH_OUTPUT_DIR) / "GRAPH_OUTPUT.md"
     out.write_text(report, encoding="utf-8")
-    print(f"✓ GRAPH_REPORT.md → {out}")
+    print(f"✓ GRAPH_OUTPUT.md → {out}")
 
 
 print("graph_to_context defined ✓")

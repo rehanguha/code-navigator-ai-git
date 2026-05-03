@@ -3,6 +3,7 @@ import { FolderUp, FileArchive, Loader2, Globe, ArrowRight, Sparkles } from 'luc
 import { motion, AnimatePresence } from 'framer-motion';
 import { useFiles } from '../../context/FileContext';
 import { useRepo } from '../../context/RepoContext';
+import { useGlobalChat } from '../../context/ChatContext';
 import { useTheme } from '../../hooks/useTheme';
 import { buildVirtualTree } from '../../utils/fileSystem';
 import { isBannedPath } from '../../utils/sanitizer';
@@ -13,7 +14,7 @@ type IngestMode = 'local' | 'upload' | 'existing';
 
 export const InitialScreen = ({ onStart }: { onStart: () => void }) => {
   const { setFileTree } = useFiles();
-  const { setRepoName, uploadCodebase } = useRepo();
+  const { setRepoName, uploadCodebase, processCodebase } = useRepo();
   const { theme } = useTheme();
   const folderInputRef = useRef<HTMLInputElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -108,6 +109,12 @@ export const InitialScreen = ({ onStart }: { onStart: () => void }) => {
         const name = await uploadCodebase(pendingZip);
         setFileTree({ name, path: name, type: 'folder', children: [] });
         onStart();
+        // Auto-trigger processing after upload
+        try {
+          await processCodebase(name);
+        } catch (err) {
+          console.error('Processing failed:', err);
+        }
       } else {
         let virtualTree: FileNode | null = null;
 
@@ -324,10 +331,10 @@ export const InitialScreen = ({ onStart }: { onStart: () => void }) => {
             />
             <Loader2 size={36} style={{ color: 'var(--accent-color)', animation: 'spin 1.5s linear infinite', zIndex: 10 }} />
             <h2 style={{ color: 'var(--text-primary)', marginTop: '24px', fontWeight: 600, zIndex: 10, letterSpacing: '-0.3px', fontSize: '16px' }}>
-              {ingestMode === 'upload' ? 'Uploading codebase' : 'Indexing codebase'}
+              {ingestMode === 'upload' ? 'Processing codebase' : 'Indexing codebase'}
             </h2>
             <p style={{ color: 'var(--text-secondary)', marginTop: '8px', zIndex: 10, fontSize: '13px' }}>
-              {ingestMode === 'upload' ? 'Sending files to server...' : 'Analyzing structure & syntax...'}
+              {ingestMode === 'upload' ? 'Uploading, documenting, and generating graph...' : 'Analyzing structure & syntax...'}
             </p>
           </motion.div>
         )}

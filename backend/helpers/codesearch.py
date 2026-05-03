@@ -10,7 +10,7 @@ client = genai.Client(vertexai=True, project=PROJECT_ID, location=LOCATION)
 
 def get_chat_context(repo_name):
     repo_path = os.path.join(OUTPUT_BASE_DIR, repo_name)
-    md_file = os.path.join(repo_path, "graphv3", "GRAPH_REPORT.md")
+    md_file = os.path.join(repo_path, GRAPH_DIR_NAME, "GRAPH_OUTPUT.md")
     json_file = os.path.join(repo_path, "unified_full_data.json")
     try:
         with open(md_file, "r", encoding="utf-8") as f: graph_ctx = f.read()

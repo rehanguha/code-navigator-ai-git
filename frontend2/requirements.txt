@@ -1,0 +1,5 @@
+streamlit>=1.32.0
+streamlit-monaco>=0.1.0
+httpx>=0.27.0
+python-multipart>=0.0.9
+packaging>=24.0

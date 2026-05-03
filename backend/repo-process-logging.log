@@ -999,3 +999,7 @@ pip install python-multipart
 2026-05-03 12:44:24,820 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
 2026-05-03 12:44:24,821 [INFO] STARTING TECH DEBT ANALYSIS: bak
 2026-05-03 12:44:24,821 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 16:39:45,299 [INFO] Uploaded and extracted repo: test_upload at /input-files/test_upload
+2026-05-03 16:45:38,969 [INFO] Uploaded and extracted repo: bak at /input-files/bak
+2026-05-03 17:07:07,113 [INFO] Uploaded and extracted repo: bak at /input-files/bak
+2026-05-03 17:12:25,696 [INFO] Uploaded and extracted repo: bak at /input-files/bak

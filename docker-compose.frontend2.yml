@@ -1,0 +1,24 @@
+# Docker Compose for Streamlit Frontend2
+# Usage: docker-compose -f docker-compose.yml -f docker-compose.frontend2.yml up --build
+# Or standalone: docker-compose -f docker-compose.frontend2.yml up --build
+
+version: '3.8'
+
+services:
+  # Backend API (reused from main compose)
+  api:
+    build: ./backend
+    ports:
+      - "8086:8086"
+    environment:
+      - PYTONUNBUFFERED=1
+
+  # Streamlit Frontend2
+  frontend2:
+    build: ./frontend2
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    environment:
+      - BACKEND_URL=http://api:8086

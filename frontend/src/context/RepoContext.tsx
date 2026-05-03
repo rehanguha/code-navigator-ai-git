@@ -9,6 +9,7 @@ type RepoContextType = {
   resetRepo: () => void;
   checkStatus: () => Promise<void>;
   uploadCodebase: (file: File) => Promise<string>;
+  processCodebase: (repoName: string) => Promise<any>;
 };
 
 const RepoContext = createContext<RepoContextType | undefined>(undefined);
@@ -59,8 +60,12 @@ export function RepoProvider({ children }: { children: ReactNode }) {
     return result.repo_name;
   }, []);
 
+  const processCodebase = useCallback(async (repoName: string) => {
+    return apiService.inlineComment(repoName);
+  }, []);
+
   return (
-    <RepoContext.Provider value={{ repoName, isUploaded, status, setRepoName, resetRepo, checkStatus, uploadCodebase }}>
+    <RepoContext.Provider value={{ repoName, isUploaded, status, setRepoName, resetRepo, checkStatus, uploadCodebase, processCodebase }}>
       {children}
     </RepoContext.Provider>
   );

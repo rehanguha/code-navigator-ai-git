@@ -1,3 +1,7 @@
+# Docker Compose for React Frontend (Original)
+# Usage: docker-compose up --build
+# Or with frontend2: docker-compose -f docker-compose.yml -f docker-compose.frontend2.yml up --build
+
 services:
   # Your existing Frontend service
   app:
@@ -15,7 +19,7 @@ services:
       - CHOKIDAR_USEPOLLING=true
       - WATCHPACK_POLLING=true
       - VITE_PROXY_TARGET=http://api:8086
-
+  
   # New Backend service
   api:
     build: 
@@ -28,7 +32,7 @@ services:
     environment:
       - PYTHONUNBUFFERED=1
     command: uvicorn main:app --host 0.0.0.0 --port 8086 --reload
-
+  
 secrets:
   npmtoken:
     environment: NPM_TOKEN
