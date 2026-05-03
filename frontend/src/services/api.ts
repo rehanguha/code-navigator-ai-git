@@ -145,6 +145,13 @@ export const apiService = {
     ) as unknown as Promise<ChatMessage>;
   },
 
+  async getFileTree(repoName: string): Promise<any> {
+    return fetchApi<any>('/fileTree', {
+      method: 'POST',
+      body: JSON.stringify({ input_repo: repoName }),
+    });
+  },
+
   async getFileContent(node: { nativeFile?: File }): Promise<string> {
     if (node.nativeFile) {
       return node.nativeFile.text();

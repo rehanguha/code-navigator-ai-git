@@ -2,11 +2,12 @@
 import os
 import zipfile
 import shutil
+from pathlib import Path
 from pydantic import BaseModel
 from concurrent.futures import ThreadPoolExecutor
 from fastapi import FastAPI, HTTPException, UploadFile, File
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import StreamingResponse
+from fastapi.responses import StreamingResponse, JSONResponse
 from config import PORT, PROJECT_ROOT, INPUT_BASE_DIR, OUTPUT_BASE_DIR, ZIP_LANDING_DIR
 from utils import logger, reset_session_stats, session_stats, log_session_final, history_lock, chat_histories
 from helpers.inline_comments import (
@@ -187,6 +188,57 @@ async def reset_chat_session(request_body: dict):
     with history_lock:
         chat_histories[sid] = []
     return {"status": "success", "message": f"Session {sid} reset."}
+
+def build_file_tree(base_path: str) -> dict | None:
+    """Recursively build a file tree structure from a directory path."""
+    if not os.path.exists(base_path):
+        return None
+    
+    def _build_tree(dir_path: str) -> dict:
+        name = os.path.basename(dir_path) or os.path.basename(base_path)
+        tree = {
+            "name": name,
+            "path": dir_path,
+            "type": "folder",
+            "children": []
+        }
+        
+        try:
+            entries = sorted(os.listdir(dir_path))
+            for entry in entries:
+                if entry.startswith('.') or entry == '__pycache__':
+                    continue
+                full_path = os.path.join(dir_path, entry)
+                if os.path.isdir(full_path):
+                    tree["children"].append(_build_tree(full_path))
+                else:
+                    tree["children"].append({
+                        "name": entry,
+                        "path": full_path,
+                        "type": "file"
+                    })
+        except PermissionError:
+            pass
+        
+        return tree
+    
+    return _build_tree(base_path)
+
+@app.post("/fileTree")
+async def get_file_tree(request: RepoPathRequest):
+    """Returns file tree for both input-files and processed-outputs."""
+    repo_name = request.input_repo
+    
+    input_path = os.path.join(INPUT_BASE_DIR, repo_name)
+    output_path = os.path.join(OUTPUT_BASE_DIR, repo_name)
+    
+    input_tree = build_file_tree(input_path)
+    processed_tree = build_file_tree(output_path)
+    
+    return JSONResponse(content={
+        "input_tree": input_tree,
+        "processed_tree": processed_tree
+    })
 
 
 if __name__ == "__main__":

@@ -314,8 +314,6 @@ const ExplorerPanel = () => {
     </button>
   );
 
-  // Get current tree based on view mode
-  const currentTree = viewMode === 'input' ? fileTree : processedFileTree;
   const currentLabel = viewMode === 'input' ? (fileTree?.name || 'Input Files') : (processedFileTree?.name || 'Processed Files');
 
   return (

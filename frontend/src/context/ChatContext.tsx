@@ -12,6 +12,7 @@ type ChatContextType = {
   aiMode: string;
   setAiMode: (mode: string) => void;
   resetSession: () => Promise<void>;
+  setProcessedFileTree: (tree: FileNode | null) => void;
 };
 
 const AI_MODE_MAP: Record<string, string> = {
@@ -32,7 +33,7 @@ export function ChatProvider({ children }: { children: ReactNode }) {
   const streamController = useRef<AbortController | null>(null);
   const sessionIdRef = useRef(`session-${Date.now()}-${++sessionIdCounter}`);
   const { repoName } = useRepo();
-  const { openFile } = useFiles();
+  const { openFile, setProcessedFileTree } = useFiles();
 
   const resetSession = useCallback(async () => {
     sessionIdRef.current = `session-${Date.now()}-${++sessionIdCounter}`;
@@ -151,6 +152,24 @@ export function ChatProvider({ children }: { children: ReactNode }) {
 
         try {
           const result = await apiService.inlineComment(repoName);
+
+          // Fetch and update the processed file tree
+          try {
+            const fileTreeData = await apiService.getFileTree(repoName);
+            if (fileTreeData.processed_tree) {
+              // Convert the plain object to FileNode type
+              const convertToTree = (node: any): FileNode => ({
+                name: node.name,
+                path: node.path,
+                type: node.type,
+                children: node.children?.map(convertToTree),
+              });
+              setProcessedFileTree(convertToTree(fileTreeData.processed_tree));
+            }
+          } catch (e) {
+            console.error('Failed to fetch processed tree:', e);
+          }
+
           setMessages((prev) => [
             ...prev,
             {
@@ -233,7 +252,7 @@ export function ChatProvider({ children }: { children: ReactNode }) {
   );
 
   return (
-    <ChatContext.Provider value={{ messages, isTyping, sendMessage, sendAction, aiMode, setAiMode, resetSession }}>
+    <ChatContext.Provider value={{ messages, isTyping, sendMessage, sendAction, aiMode, setAiMode, resetSession, setProcessedFileTree }}>
       {children}
     </ChatContext.Provider>
   );

@@ -9,11 +9,12 @@ import { buildVirtualTree } from '../../utils/fileSystem';
 import { isBannedPath } from '../../utils/sanitizer';
 import JSZip from 'jszip';
 import type { FileNode } from '../../types';
+import { apiService } from '../../services/api';
 
 type IngestMode = 'local' | 'upload' | 'existing';
 
 export const InitialScreen = ({ onStart }: { onStart: () => void }) => {
-  const { setFileTree } = useFiles();
+  const { setFileTree, setProcessedFileTree } = useFiles();
   const { setRepoName, uploadCodebase, processCodebase } = useRepo();
   const { theme } = useTheme();
   const folderInputRef = useRef<HTMLInputElement>(null);
@@ -112,6 +113,22 @@ export const InitialScreen = ({ onStart }: { onStart: () => void }) => {
         // Auto-trigger processing after upload
         try {
           await processCodebase(name);
+
+          // Fetch and set the processed file tree
+          try {
+            const fileTreeData = await apiService.getFileTree(name);
+            if (fileTreeData.processed_tree) {
+              const convertToTree = (node: any): FileNode => ({
+                name: node.name,
+                path: node.path,
+                type: node.type,
+                children: node.children?.map(convertToTree),
+              });
+              setProcessedFileTree(convertToTree(fileTreeData.processed_tree));
+            }
+          } catch (e) {
+            console.error('Failed to fetch processed tree:', e);
+          }
         } catch (err) {
           console.error('Processing failed:', err);
         }
