@@ -189,16 +189,19 @@ async def reset_chat_session(request_body: dict):
         chat_histories[sid] = []
     return {"status": "success", "message": f"Session {sid} reset."}
 
-def build_file_tree(base_path: str) -> dict | None:
-    """Recursively build a file tree structure from a directory path."""
+def build_file_tree(base_path: str, relative_prefix: str = "") -> dict | None:
+    """Recursively build a file tree structure from a directory path.
+    Returns relative paths that can be used with /file-content endpoint."""
     if not os.path.exists(base_path):
         return None
     
-    def _build_tree(dir_path: str) -> dict:
+    def _build_tree(dir_path: str, prefix: str = "") -> dict:
         name = os.path.basename(dir_path) or os.path.basename(base_path)
+        # Store relative path for backend file serving
+        rel_path = prefix or name
         tree = {
             "name": name,
-            "path": dir_path,
+            "path": rel_path,
             "type": "folder",
             "children": []
         }
@@ -209,12 +212,13 @@ def build_file_tree(base_path: str) -> dict | None:
                 if entry.startswith('.') or entry == '__pycache__':
                     continue
                 full_path = os.path.join(dir_path, entry)
+                entry_rel_path = f"{prefix}/{entry}" if prefix else entry
                 if os.path.isdir(full_path):
-                    tree["children"].append(_build_tree(full_path))
+                    tree["children"].append(_build_tree(full_path, entry_rel_path))
                 else:
                     tree["children"].append({
                         "name": entry,
-                        "path": full_path,
+                        "path": entry_rel_path,
                         "type": "file"
                     })
         except PermissionError:
@@ -232,13 +236,45 @@ async def get_file_tree(request: RepoPathRequest):
     input_path = os.path.join(INPUT_BASE_DIR, repo_name)
     output_path = os.path.join(OUTPUT_BASE_DIR, repo_name)
     
-    input_tree = build_file_tree(input_path)
-    processed_tree = build_file_tree(output_path)
+    input_tree = build_file_tree(input_path, repo_name) if os.path.exists(input_path) else None
+    processed_tree = build_file_tree(output_path, repo_name) if os.path.exists(output_path) else None
     
     return JSONResponse(content={
         "input_tree": input_tree,
         "processed_tree": processed_tree
     })
+
+
+@app.get("/file-content/{repo_name}/{path:path}")
+async def get_file_content(repo_name: str, path: str):
+    """Serve files from input-files or processed-outputs."""
+    # Security: prevent path traversal
+    if '..' in path or path.startswith('/'):
+        raise HTTPException(status_code=400, detail="Invalid path")
+    
+    # The path might be URL-encoded, decode it
+    from urllib.parse import unquote
+    path = unquote(path)
+    
+    # Try processed-outputs first, then input-files
+    # path might be like "graph-files/graph.html" or "src/index.js"
+    full_path = os.path.join(OUTPUT_BASE_DIR, repo_name, path)
+    if not os.path.exists(full_path):
+        full_path = os.path.join(INPUT_BASE_DIR, repo_name, path)
+    
+    if not os.path.exists(full_path) or not os.path.isfile(full_path):
+        raise HTTPException(status_code=404, detail=f"File not found: {path}")
+    
+    try:
+        # Try UTF-8 first, fall back to binary read for non-text files
+        try:
+            with open(full_path, 'r', encoding='utf-8') as f:
+                content = f.read()
+        except UnicodeDecodeError:
+            return {"content": "// Binary file - cannot display"}
+        return {"content": content}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Error reading file: {str(e)}")
 
 
 if __name__ == "__main__":

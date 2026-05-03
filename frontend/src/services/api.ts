@@ -152,10 +152,15 @@ export const apiService = {
     });
   },
 
-  async getFileContent(node: { nativeFile?: File }): Promise<string> {
-    if (node.nativeFile) {
-      return node.nativeFile.text();
+  async getFileContent(path: string): Promise<{ content: string }> {
+    // Fetch file content from backend
+    const response = await fetch(`${API_BASE}/file-content/${path}`, {
+      method: 'GET',
+    });
+    if (!response.ok) {
+      const error = await response.text().catch(() => response.statusText);
+      throw new Error(`Failed to load file (${response.status}): ${error}`);
     }
-    return '// No content available';
+    return response.json();
   },
 };
