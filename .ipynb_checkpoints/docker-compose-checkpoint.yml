@@ -1,0 +1,34 @@
+services:
+  # Your existing Frontend service
+  app:
+    build:
+      context: ./frontend
+      secrets:
+        - npmtoken
+    container_name: codenavigator-app
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+      - WATCHPACK_POLLING=true
+      - VITE_API_URL=http://localhost:8000  # Tell React where the API is
+
+  # New Backend service
+  api:
+    build: 
+      context: ./backend  # Path to your FastAPI folder
+    container_name: codenavigator-api
+    ports:
+      - "8086:8086"
+    volumes:
+      - ./backend:/app    # Sync code for hot-reloading
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: uvicorn main:app --host 0.0.0.0 --port 8086 --reload
+
+secrets:
+  npmtoken:
+    environment: NPM_TOKEN

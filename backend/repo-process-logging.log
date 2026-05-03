@@ -1,0 +1,977 @@
+2026-04-23 11:56:35,042 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:56:35,042 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:56:35,050 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:56:35,052 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:56:35,055 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:56:35,056 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:56:44,129 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:56:44,132 [INFO] [Documenting __init__.py] Tokens: P=42, C=254
+2026-04-23 11:56:44,133 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:56:44,529 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:56:44,531 [INFO] [Documenting __init__.py] Tokens: P=45, C=221
+2026-04-23 11:56:47,340 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:56:47,342 [INFO] [Documenting __init__.py] Tokens: P=21, C=304
+2026-04-23 11:56:49,141 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:56:49,144 [INFO] [Documenting test_brisque.py] Tokens: P=220, C=606
+2026-04-23 11:56:49,145 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:56:58,026 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:56:58,029 [INFO] [Summary brisque/models] Tokens: P=361, C=394
+2026-04-23 11:57:00,256 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:57:00,258 [INFO] [Summary brisque/tests] Tokens: P=690, C=424
+2026-04-23 11:57:03,013 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:57:03,015 [INFO] [Documenting setup.py] Tokens: P=337, C=800
+2026-04-23 11:57:24,661 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:57:24,664 [INFO] [Documenting brisque.py] Tokens: P=2364, C=4271
+2026-04-23 11:57:24,665 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:57:35,189 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:57:35,192 [INFO] [Summary brisque] Tokens: P=646, C=466
+2026-04-23 11:57:35,193 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:57:50,596 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:57:50,599 [INFO] [Summary .] Tokens: P=408, C=637
+2026-04-23 11:57:50,643 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 11:57:50,644 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:57:50,653 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 11:57:50,654 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:57:50,659 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 11:57:50,660 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 11:57:50,661 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 11:57:50,661 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 11:57:50,662 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:57:50,663 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 11:57:50,665 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:57:50,668 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:57:50,668 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:57:50,674 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 11:57:58,690 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:57:58,692 [INFO] [Detailed Summary __init__.py] Tokens: P=280, C=188
+2026-04-23 11:57:59,853 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:57:59,855 [INFO] [Detailed Summary __init__.py] Tokens: P=363, C=158
+2026-04-23 11:58:00,218 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:58:00,221 [INFO] [Detailed Summary __init__.py] Tokens: P=318, C=178
+2026-04-23 11:58:00,761 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:58:00,764 [INFO] [Detailed Summary test_brisque.py] Tokens: P=667, C=190
+2026-04-23 11:58:00,941 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:58:00,943 [INFO] [Detailed Summary setup.py] Tokens: P=858, C=198
+2026-04-23 11:58:01,044 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:58:01,046 [INFO] [Detailed Summary setup-checkpoint.py] Tokens: P=838, C=218
+2026-04-23 11:58:02,963 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 11:58:02,965 [INFO] [Detailed Summary brisque.py] Tokens: P=4330, C=277
+2026-04-23 11:58:02,971 [INFO] Unified JSON and XML files created successfully.
+2026-04-23 11:58:02,971 [INFO] SESSION SUMMARY: 38784 tokens
+2026-04-23 12:06:05,360 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:06:05,364 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:06:05,369 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:06:05,372 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:06:05,374 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:06:05,376 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:06:15,351 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:06:15,354 [INFO] [Documenting __init__.py] Tokens: P=42, C=254
+2026-04-23 12:06:15,354 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:06:15,486 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:06:15,489 [INFO] [Documenting __init__.py] Tokens: P=21, C=304
+2026-04-23 12:06:16,992 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:06:16,994 [INFO] [Documenting __init__.py] Tokens: P=45, C=245
+2026-04-23 12:06:19,970 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:06:19,973 [INFO] [Documenting test_brisque.py] Tokens: P=220, C=598
+2026-04-23 12:06:19,974 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:06:23,228 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:06:23,230 [INFO] [Documenting setup.py] Tokens: P=337, C=874
+2026-04-23 12:06:29,679 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:06:29,681 [INFO] [Summary brisque/models] Tokens: P=361, C=394
+2026-04-23 12:06:31,481 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:06:31,484 [INFO] [Summary brisque/tests] Tokens: P=691, C=395
+2026-04-23 12:07:30,740 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:07:30,743 [INFO] [Documenting brisque.py] Tokens: P=2364, C=4548
+2026-04-23 12:07:30,744 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:07:44,291 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:07:44,293 [INFO] [Summary brisque] Tokens: P=671, C=549
+2026-04-23 12:07:44,293 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:08:17,487 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:08:17,490 [INFO] [Summary .] Tokens: P=422, C=630
+2026-04-23 12:08:17,531 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 12:08:17,532 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:08:17,537 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 12:08:17,538 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:08:17,538 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 12:08:17,542 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:08:17,549 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 12:08:17,550 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 12:08:17,551 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:08:17,554 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 12:08:17,555 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:08:17,559 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:08:26,265 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:08:26,268 [INFO] [Detailed Summary __init__.py] Tokens: P=304, C=185
+2026-04-23 12:08:26,482 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:08:26,484 [INFO] [Detailed Summary __init__.py] Tokens: P=318, C=178
+2026-04-23 12:08:26,993 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:08:26,995 [INFO] [Detailed Summary test_brisque.py] Tokens: P=659, C=214
+2026-04-23 12:08:27,232 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:08:27,234 [INFO] [Detailed Summary brisque.py] Tokens: P=4607, C=268
+2026-04-23 12:08:27,240 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:08:27,242 [INFO] [Detailed Summary setup.py] Tokens: P=932, C=224
+2026-04-23 12:08:29,038 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:08:29,040 [INFO] [Detailed Summary __init__.py] Tokens: P=363, C=152
+2026-04-23 12:08:29,046 [INFO] Unified JSON and XML files created successfully.
+2026-04-23 12:08:29,046 [INFO] SESSION SUMMARY: 37808 tokens
+2026-04-23 12:14:45,891 [ERROR] Directory check failed. Looked in: /home/jupyter/dev/sd/brisque-0.0.16
+2026-04-23 12:16:39,786 [INFO] Starting LLD stream generation for brisque-0.0.16...
+2026-04-23 12:16:39,786 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:16:56,929 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-23 12:21:29,424 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:21:29,424 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:21:29,432 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:21:29,436 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:21:29,438 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:21:29,441 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:53:25,705 [INFO] STARTING TECH DEBT ANALYSIS: brisque-0.0.16
+2026-04-23 12:53:25,705 [INFO] Analyzing technical debt for: brisque-0.0.16
+2026-04-23 12:53:25,706 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 12:53:44,449 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 12:53:44,452 [INFO] Tech debt analysis saved to: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16/tech_debt_analysis.json
+2026-04-23 13:04:40,950 [INFO] STARTING TECH DEBT ANALYSIS: brisque-0.0.16
+2026-04-23 13:04:40,951 [INFO] Analyzing technical debt for: brisque-0.0.16
+2026-04-23 13:04:40,951 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:05:00,851 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:05:00,854 [INFO] Tech debt analysis saved to: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16/tech_debt_analysis.json
+2026-04-23 13:05:00,854 [INFO] 
+==================================================
+TECH DEBT ANALYSIS COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    9134
+Total Candidate Tokens: 732
+Total Session Tokens:   11284
+==================================================
+2026-04-23 13:07:45,020 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:07:45,023 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:07:45,030 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:07:45,032 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:07:45,034 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:07:45,035 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:07:54,293 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:07:54,295 [INFO] [Documenting __init__.py] Tokens: P=45, C=221
+2026-04-23 13:07:57,548 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:07:57,550 [INFO] [Documenting __init__.py] Tokens: P=21, C=225
+2026-04-23 13:08:00,498 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:08:00,500 [INFO] [Documenting test_brisque.py] Tokens: P=220, C=606
+2026-04-23 13:08:00,501 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:08:04,409 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:08:04,411 [INFO] [Documenting __init__.py] Tokens: P=42, C=257
+2026-04-23 13:08:04,412 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:08:04,807 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:08:04,810 [INFO] [Documenting setup.py] Tokens: P=337, C=874
+2026-04-23 13:08:13,025 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:08:13,028 [INFO] [Summary brisque/tests] Tokens: P=682, C=383
+2026-04-23 13:08:27,152 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:08:27,155 [INFO] [Summary brisque/models] Tokens: P=369, C=428
+2026-04-23 13:08:33,549 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:08:33,552 [INFO] [Documenting brisque.py] Tokens: P=2364, C=4271
+2026-04-23 13:08:33,553 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:08:46,066 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:08:46,068 [INFO] [Summary brisque] Tokens: P=634, C=445
+2026-04-23 13:08:46,069 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:09:02,897 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:09:02,900 [INFO] [Summary .] Tokens: P=422, C=543
+2026-04-23 13:09:02,947 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 13:09:02,949 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:09:02,956 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 13:09:02,957 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:09:02,959 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 13:09:02,961 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:09:02,964 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 13:09:02,965 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:09:02,968 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 13:09:02,968 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-23 13:09:02,971 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:09:02,974 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:09:11,061 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:09:11,063 [INFO] [Detailed Summary __init__.py] Tokens: P=280, C=202
+2026-04-23 13:09:11,501 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:09:11,503 [INFO] [Detailed Summary __init__.py] Tokens: P=316, C=163
+2026-04-23 13:09:11,988 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:09:11,990 [INFO] [Detailed Summary __init__.py] Tokens: P=284, C=132
+2026-04-23 13:09:12,659 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:09:12,662 [INFO] [Detailed Summary test_brisque.py] Tokens: P=667, C=190
+2026-04-23 13:09:15,726 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:09:15,728 [INFO] [Detailed Summary brisque.py] Tokens: P=4330, C=274
+2026-04-23 13:09:23,207 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-23 13:09:23,210 [INFO] [Detailed Summary setup.py] Tokens: P=932, C=232
+2026-04-23 13:09:23,216 [INFO] Unified JSON and XML files created successfully.
+2026-04-23 13:09:23,216 [INFO] 
+==================================================
+INLINE COMMENT AND REPO PROCESS COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    11945
+Total Candidate Tokens: 9446
+Total Session Tokens:   36695
+==================================================
+2026-04-23 13:13:46,649 [INFO] Starting LLD stream generation for brisque-0.0.16...
+2026-04-23 13:13:46,649 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:14:01,897 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-23 13:14:26,251 [INFO] 
+==================================================
+BUILD LLD COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    20560
+Total Candidate Tokens: 12404
+Total Session Tokens:   49857
+==================================================
+2026-04-23 13:41:04,456 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-23 13:41:04,470 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:41:07,744 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-23 13:41:08,185 [INFO] 
+==================================================
+CHAT SEARCH (MEDIUM) COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    14005
+Total Candidate Tokens: 63
+Total Session Tokens:   14211
+==================================================
+2026-04-23 13:41:24,931 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-23 13:41:24,932 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:41:30,281 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-23 13:41:34,722 [INFO] 
+==================================================
+CHAT SEARCH (MEDIUM) COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    28079
+Total Candidate Tokens: 543
+Total Session Tokens:   29191
+==================================================
+2026-04-23 13:42:17,328 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-23 13:42:17,330 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:42:22,166 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-23 13:42:24,166 [INFO] 
+==================================================
+CHAT SEARCH (MEDIUM) COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    42639
+Total Candidate Tokens: 805
+Total Session Tokens:   44346
+==================================================
+2026-04-23 13:42:59,402 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-23 13:42:59,403 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-23 13:43:06,332 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-23 13:43:11,115 [INFO] 
+==================================================
+CHAT SEARCH (MEDIUM) COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    57467
+Total Candidate Tokens: 1528
+Total Session Tokens:   60563
+==================================================
+2026-04-28 12:30:56,404 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-28 12:32:11,435 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-28 12:32:11,447 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-28 12:32:15,094 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-28 12:32:16,680 [INFO] 
+==================================================
+CHAT SESSION: USER_123_CONVERSATION_1 COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    13969
+Total Candidate Tokens: 220
+Total Session Tokens:   14456
+==================================================
+2026-04-28 12:32:37,874 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-28 12:32:37,875 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-28 12:32:42,803 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-28 12:32:44,146 [INFO] 
+==================================================
+CHAT SESSION: USER_123_CONVERSATION_1 COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    28162
+Total Candidate Tokens: 401
+Total Session Tokens:   29237
+==================================================
+2026-04-28 12:33:01,076 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-28 12:33:01,078 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-28 12:33:08,308 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-28 12:33:11,517 [INFO] 
+==================================================
+CHAT SESSION: USER_123_CONVERSATION_1 COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    42542
+Total Candidate Tokens: 799
+Total Session Tokens:   44580
+==================================================
+2026-04-28 12:41:27,434 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-28 12:41:27,439 [INFO] 
+
+Chat History: []
+
+
+2026-04-28 12:41:27,440 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-28 12:41:33,954 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-28 12:41:37,596 [INFO] 
+==================================================
+CHAT SESSION: USER_123_CONVERSATION_1 COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    13967
+Total Candidate Tokens: 418
+Total Session Tokens:   14964
+==================================================
+2026-04-28 12:41:54,102 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-28 12:41:54,103 [INFO] 
+
+Chat History: [{'role': 'user', 'parts': [{'text': 'what are the models used'}]}, {'role': 'model', 'parts': [{'text': 'Based on the provided codebase, the BRISQUE (Blind/Referenceless Image Spatial Quality Evaluator) library relies on the following models to evaluate image quality:\n\n**1. Pre-trained Support Vector Machine (SVM) / Support Vector Regressor (SVR)**\n* **Role:** This is the core predictive machine learning model. It takes the extracted image features and predicts the final continuous image quality score.\n* **Implementation:** It uses the `libsvm-official` library. \n* **Assets:** The pre-trained weights for this model are loaded from a local text file named `svm.txt` (located in the `brisque/models/` directory).\n\n**2. Feature Scaling Model (Min-Max Scaler)**\n* **Role:** Before the features are passed into the SVM, they must be scaled to a specific range `[-1, 1]`. This ensures the SVM performs accurately based on how it was originally trained.\n* **Assets:** The normalization parameters (minimum and maximum boundaries from the training dataset) are loaded from a serialized dictionary file named `normalize.pickle`.\n\n**3. Statistical Models (For Feature Extraction)**\nWhile not "machine learning" models in the traditional sense, the algorithm relies heavily on specific statistical distribution models to extract Natural Scene Statistics (NSS):\n* **Asymmetric Generalized Gaussian Distribution (AGGD):** Used extensively in the `asymmetric_generalized_gaussian_fit` method to model the pairwise products of neighboring pixels and capture asymmetries in the image\'s structure.\n* **Generalized Gaussian Distribution (GGD):** Used mathematically to represent the Mean Subtracted Contrast Normalized (MSCN) coefficients of natural images. \n\n**Summary of the Pipeline:**\nThe image is passed through mathematical convolution -> Statistical parameters are fitted using **AGGD** to get 36 features -> Features are normalized using bounds from **`normalize.pickle`** -> The final score is predicted using the **`libsvm`** model loaded from **`svm.txt`**.'}]}]
+
+
+2026-04-28 12:41:54,104 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-28 12:41:59,156 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-28 12:42:02,211 [INFO] 
+==================================================
+CHAT SESSION: USER_123_CONVERSATION_1 COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    28357
+Total Candidate Tokens: 803
+Total Session Tokens:   30054
+==================================================
+2026-04-28 12:42:22,585 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-28 12:42:22,586 [INFO] 
+
+Chat History: [{'role': 'user', 'parts': [{'text': 'what are the models used'}]}, {'role': 'model', 'parts': [{'text': 'Based on the provided codebase, the BRISQUE (Blind/Referenceless Image Spatial Quality Evaluator) library relies on the following models to evaluate image quality:\n\n**1. Pre-trained Support Vector Machine (SVM) / Support Vector Regressor (SVR)**\n* **Role:** This is the core predictive machine learning model. It takes the extracted image features and predicts the final continuous image quality score.\n* **Implementation:** It uses the `libsvm-official` library. \n* **Assets:** The pre-trained weights for this model are loaded from a local text file named `svm.txt` (located in the `brisque/models/` directory).\n\n**2. Feature Scaling Model (Min-Max Scaler)**\n* **Role:** Before the features are passed into the SVM, they must be scaled to a specific range `[-1, 1]`. This ensures the SVM performs accurately based on how it was originally trained.\n* **Assets:** The normalization parameters (minimum and maximum boundaries from the training dataset) are loaded from a serialized dictionary file named `normalize.pickle`.\n\n**3. Statistical Models (For Feature Extraction)**\nWhile not "machine learning" models in the traditional sense, the algorithm relies heavily on specific statistical distribution models to extract Natural Scene Statistics (NSS):\n* **Asymmetric Generalized Gaussian Distribution (AGGD):** Used extensively in the `asymmetric_generalized_gaussian_fit` method to model the pairwise products of neighboring pixels and capture asymmetries in the image\'s structure.\n* **Generalized Gaussian Distribution (GGD):** Used mathematically to represent the Mean Subtracted Contrast Normalized (MSCN) coefficients of natural images. \n\n**Summary of the Pipeline:**\nThe image is passed through mathematical convolution -> Statistical parameters are fitted using **AGGD** to get 36 features -> Features are normalized using bounds from **`normalize.pickle`** -> The final score is predicted using the **`libsvm`** model loaded from **`svm.txt`**.'}]}, {'role': 'user', 'parts': [{'text': 'what are the models used'}]}, {'role': 'model', 'parts': [{'text': 'Based on the codebase provided, there is **one primary Machine Learning model** and **two statistical models** used to evaluate image quality:\n\n### 1. Machine Learning Model: Support Vector Machine (SVM)\nThe library uses a pre-trained Support Vector Regressor (SVR) to predict the final image quality score. \n* **Library:** `libsvm` (specifically `libsvm-official`).\n* **File:** The pre-trained model weights are stored in `brisque/models/svm.txt`.\n* **Data Scaler:** The SVM requires features to be scaled between `[-1, 1]`. The normalization parameters (min/max values) from the original training dataset are saved as a pickled model/dictionary in `brisque/models/normalize.pickle`.\n\n### 2. Statistical / Mathematical Models\nBefore the SVM can score the image, the code extracts 36 features (Natural Scene Statistics) using parametric statistical models:\n* **Asymmetric Generalized Gaussian Distribution (AGGD):** The core statistical model used in the `asymmetric_generalized_gaussian_fit` method. It is fitted to the pairwise products of neighboring pixels to extract shape, mean, left variance, and right variance features.\n* **Generalized Gaussian Distribution (GGD):** Used to model the Mean Subtracted Contrast Normalized (MSCN) coefficients, which generally follow this distribution in natural, undistorted images.\n\n**How they work together:**\n1. The code applies mathematical operations to the image to get coefficients.\n2. It fits those coefficients to the **AGGD / GGD** statistical models to extract 36 features.\n3. It scales those features using the parameters in **`normalize.pickle`**.\n4. It feeds the scaled features into the **SVM model (`svm.txt`)** to predict the final quality score.'}]}]
+
+
+2026-04-28 12:42:22,586 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-28 12:42:31,034 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-28 12:42:35,778 [INFO] 
+==================================================
+CHAT SESSION: USER_123_CONVERSATION_1 COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    43138
+Total Candidate Tokens: 1339
+Total Session Tokens:   46077
+==================================================
+2026-04-28 12:43:27,075 [INFO] Chat request for brisque-0.0.16 | Mode: medium
+2026-04-28 12:43:27,076 [INFO] 
+
+Chat History: [{'role': 'user', 'parts': [{'text': 'what are the models used'}]}, {'role': 'model', 'parts': [{'text': 'Based on the provided codebase, the BRISQUE (Blind/Referenceless Image Spatial Quality Evaluator) library relies on the following models to evaluate image quality:\n\n**1. Pre-trained Support Vector Machine (SVM) / Support Vector Regressor (SVR)**\n* **Role:** This is the core predictive machine learning model. It takes the extracted image features and predicts the final continuous image quality score.\n* **Implementation:** It uses the `libsvm-official` library. \n* **Assets:** The pre-trained weights for this model are loaded from a local text file named `svm.txt` (located in the `brisque/models/` directory).\n\n**2. Feature Scaling Model (Min-Max Scaler)**\n* **Role:** Before the features are passed into the SVM, they must be scaled to a specific range `[-1, 1]`. This ensures the SVM performs accurately based on how it was originally trained.\n* **Assets:** The normalization parameters (minimum and maximum boundaries from the training dataset) are loaded from a serialized dictionary file named `normalize.pickle`.\n\n**3. Statistical Models (For Feature Extraction)**\nWhile not "machine learning" models in the traditional sense, the algorithm relies heavily on specific statistical distribution models to extract Natural Scene Statistics (NSS):\n* **Asymmetric Generalized Gaussian Distribution (AGGD):** Used extensively in the `asymmetric_generalized_gaussian_fit` method to model the pairwise products of neighboring pixels and capture asymmetries in the image\'s structure.\n* **Generalized Gaussian Distribution (GGD):** Used mathematically to represent the Mean Subtracted Contrast Normalized (MSCN) coefficients of natural images. \n\n**Summary of the Pipeline:**\nThe image is passed through mathematical convolution -> Statistical parameters are fitted using **AGGD** to get 36 features -> Features are normalized using bounds from **`normalize.pickle`** -> The final score is predicted using the **`libsvm`** model loaded from **`svm.txt`**.'}]}, {'role': 'user', 'parts': [{'text': 'what are the models used'}]}, {'role': 'model', 'parts': [{'text': 'Based on the codebase provided, there is **one primary Machine Learning model** and **two statistical models** used to evaluate image quality:\n\n### 1. Machine Learning Model: Support Vector Machine (SVM)\nThe library uses a pre-trained Support Vector Regressor (SVR) to predict the final image quality score. \n* **Library:** `libsvm` (specifically `libsvm-official`).\n* **File:** The pre-trained model weights are stored in `brisque/models/svm.txt`.\n* **Data Scaler:** The SVM requires features to be scaled between `[-1, 1]`. The normalization parameters (min/max values) from the original training dataset are saved as a pickled model/dictionary in `brisque/models/normalize.pickle`.\n\n### 2. Statistical / Mathematical Models\nBefore the SVM can score the image, the code extracts 36 features (Natural Scene Statistics) using parametric statistical models:\n* **Asymmetric Generalized Gaussian Distribution (AGGD):** The core statistical model used in the `asymmetric_generalized_gaussian_fit` method. It is fitted to the pairwise products of neighboring pixels to extract shape, mean, left variance, and right variance features.\n* **Generalized Gaussian Distribution (GGD):** Used to model the Mean Subtracted Contrast Normalized (MSCN) coefficients, which generally follow this distribution in natural, undistorted images.\n\n**How they work together:**\n1. The code applies mathematical operations to the image to get coefficients.\n2. It fits those coefficients to the **AGGD / GGD** statistical models to extract 36 features.\n3. It scales those features using the parameters in **`normalize.pickle`**.\n4. It feeds the scaled features into the **SVM model (`svm.txt`)** to predict the final quality score.'}]}, {'role': 'user', 'parts': [{'text': 'why only this model is used'}]}, {'role': 'model', 'parts': [{'text': 'The reason only this specific combination of models (Support Vector Machine + Asymmetric Generalized Gaussian Distribution) is used is because this codebase is a strict, faithful implementation of a specific, famous research algorithm named **BRISQUE** (published in 2012 by A. Mittal, A. K. Moorthy, and A. C. Bovik). \n\nIt is not a general-purpose library designed to test multiple machine learning models; rather, it is designed to do exactly what the original research paper outlined.\n\nHere is why the original creators specifically chose these models for the BRISQUE algorithm:\n\n### 1. Why the AGGD / GGD Statistical Models? (Natural Scene Statistics)\nThe entire premise of BRISQUE is based on **Natural Scene Statistics (NSS)**. \n* Research showed that if you take a pristine, high-quality photograph and calculate its local luminance (MSCN coefficients), the pixel values perfectly form a bell curve that fits a **Generalized Gaussian Distribution (GGD)**.\n* When an image is distorted (e.g., blurry, compressed, or noisy), the pixel relationships break down and the bell curve becomes skewed or asymmetrical. \n* To measure *how* distorted the image is, the algorithm fits the image data to an **Asymmetric Generalized Gaussian Distribution (AGGD)**. The shape and variance parameters of this distribution act as the mathematical "fingerprint" of the image\'s quality.\n\n### 2. Why the Support Vector Machine (SVR)?\nOnce the algorithm extracts that 36-number "fingerprint" (the features) using the AGGD, it needs to translate those numbers into a human-readable quality score (e.g., 0 to 100).\n* **Perfect for small feature sets:** SVR is highly effective at finding non-linear relationships in small, structured data (like a 36-dimensional feature vector).\n* **Small training datasets:** At the time BRISQUE was developed, the datasets of humans rating image quality (like the LIVE Image Quality Assessment Database) were relatively small (a few hundred to a few thousand images). Modern Deep Learning models would overfit on such small data, but SVR is highly robust against overfitting on small datasets.\n\n### Summary\nThis specific model combination is used because **it is lightweight, highly accurate, and mathematically elegant**. Unlike modern Deep Learning models (like CNNs) that require massive datasets, heavy computation, and GPUs to evaluate image quality, BRISQUE relies on these specific statistical rules and an SVM to run extremely fast on a standard CPU.'}]}]
+
+
+2026-04-28 12:43:27,077 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-28 12:43:33,432 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-28 12:43:37,429 [INFO] 
+==================================================
+CHAT SESSION: USER_123_CONVERSATION_1 COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    58460
+Total Candidate Tokens: 1835
+Total Session Tokens:   62460
+==================================================
+2026-04-29 10:22:47,556 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:22:47,557 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:22:47,561 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:22:47,561 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:22:47,566 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:22:47,568 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:22:58,521 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:22:58,523 [INFO] [Documenting __init__.py] Tokens: P=21, C=304
+2026-04-29 10:23:00,982 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:23:00,984 [INFO] [Documenting __init__.py] Tokens: P=45, C=229
+2026-04-29 10:23:03,894 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:23:03,896 [INFO] [Documenting setup.py] Tokens: P=337, C=760
+2026-04-29 10:23:06,417 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:23:06,419 [INFO] [Documenting __init__.py] Tokens: P=42, C=257
+2026-04-29 10:23:06,420 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:24:29,603 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:24:29,606 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:24:29,606 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:24:29,610 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:24:29,616 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:24:29,618 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:24:38,921 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:24:38,924 [INFO] [Documenting __init__.py] Tokens: P=45, C=221
+2026-04-29 10:24:40,127 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:24:40,129 [INFO] [Documenting __init__.py] Tokens: P=42, C=259
+2026-04-29 10:24:40,130 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:24:41,399 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:24:41,401 [INFO] [Documenting __init__.py] Tokens: P=21, C=225
+2026-04-29 10:24:44,465 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:24:44,467 [INFO] [Documenting setup.py] Tokens: P=337, C=760
+2026-04-29 10:24:44,892 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:24:44,894 [INFO] [Documenting test_brisque.py] Tokens: P=220, C=598
+2026-04-29 10:24:44,894 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:24:54,656 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:24:54,658 [INFO] [Summary brisque/models] Tokens: P=370, C=430
+2026-04-29 10:24:57,558 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:24:57,560 [INFO] [Summary brisque/tests] Tokens: P=683, C=425
+2026-04-29 10:25:15,007 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:25:15,011 [INFO] [Documenting brisque.py] Tokens: P=2364, C=4271
+2026-04-29 10:25:15,012 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:25:26,874 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:25:26,876 [INFO] [Summary brisque] Tokens: P=646, C=466
+2026-04-29 10:25:26,877 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:25:42,592 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:25:42,594 [INFO] [Summary .] Tokens: P=422, C=563
+2026-04-29 10:25:42,737 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:25:42,739 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:25:42,757 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:25:42,757 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:25:42,760 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:25:42,762 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:25:42,764 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:25:42,766 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:25:42,789 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:25:42,790 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:25:42,864 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:25:42,865 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:25:50,439 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:25:50,441 [INFO] [Detailed Summary __init__.py] Tokens: P=284, C=127
+2026-04-29 10:25:51,615 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:25:51,617 [INFO] [Detailed Summary __init__.py] Tokens: P=318, C=149
+2026-04-29 10:25:52,635 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:25:52,638 [INFO] [Detailed Summary test_brisque.py] Tokens: P=659, C=196
+2026-04-29 10:25:53,261 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:25:53,264 [INFO] [Detailed Summary setup.py] Tokens: P=818, C=238
+2026-04-29 10:26:00,831 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:26:00,833 [INFO] [Detailed Summary __init__.py] Tokens: P=280, C=192
+2026-04-29 10:26:07,104 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:26:07,106 [INFO] [Detailed Summary brisque.py] Tokens: P=4330, C=259
+2026-04-29 10:26:07,110 [INFO] Unified JSON and XML files created successfully.
+2026-04-29 10:26:07,110 [INFO] 
+==================================================
+INLINE COMMENT AND REPO PROCESS COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    11839
+Total Candidate Tokens: 9379
+Total Session Tokens:   37050
+==================================================
+2026-04-29 10:26:07,110 [INFO] Starting sequential graph generation...
+2026-04-29 10:26:07,111 [INFO] Building graph model for: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16
+2026-04-29 10:26:07,134 [ERROR] Sequential graph generation failed: [Errno 2] No such file or directory: 'processed-outputs/graph-files'
+2026-04-29 10:26:07,134 [ERROR] Graph step failed: [Errno 2] No such file or directory: 'processed-outputs/graph-files'
+2026-04-29 10:38:30,654 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:38:30,659 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:38:30,660 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:38:30,664 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:38:30,667 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:38:30,669 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:38:39,722 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:38:39,724 [INFO] [Documenting __init__.py] Tokens: P=45, C=221
+2026-04-29 10:38:45,490 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:38:45,493 [INFO] [Documenting test_brisque.py] Tokens: P=220, C=606
+2026-04-29 10:38:46,074 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:38:46,076 [INFO] [Documenting __init__.py] Tokens: P=21, C=250
+2026-04-29 10:38:46,077 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:38:49,389 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:38:49,391 [INFO] [Documenting setup.py] Tokens: P=337, C=874
+2026-04-29 10:38:49,485 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:38:49,487 [INFO] [Documenting __init__.py] Tokens: P=42, C=257
+2026-04-29 10:38:49,488 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:38:56,839 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:38:56,841 [INFO] [Summary brisque/tests] Tokens: P=705, C=369
+2026-04-29 10:39:00,372 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:00,375 [INFO] [Summary brisque/models] Tokens: P=369, C=471
+2026-04-29 10:39:16,043 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:16,046 [INFO] [Documenting brisque.py] Tokens: P=2364, C=4271
+2026-04-29 10:39:16,047 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:39:29,241 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:29,243 [INFO] [Summary brisque] Tokens: P=634, C=459
+2026-04-29 10:39:29,244 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:39:43,455 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:43,457 [INFO] [Summary .] Tokens: P=422, C=662
+2026-04-29 10:39:43,583 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:39:43,584 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:39:43,586 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:39:43,587 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:39:43,589 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:39:43,591 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:39:43,594 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:39:43,596 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:39:43,598 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:39:43,601 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:39:43,689 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:39:43,690 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:39:51,665 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:51,667 [INFO] [Detailed Summary test_brisque.py] Tokens: P=667, C=190
+2026-04-29 10:39:51,803 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:51,805 [INFO] [Detailed Summary __init__.py] Tokens: P=309, C=157
+2026-04-29 10:39:52,231 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:52,233 [INFO] [Detailed Summary __init__.py] Tokens: P=280, C=188
+2026-04-29 10:39:52,555 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:52,557 [INFO] [Detailed Summary __init__.py] Tokens: P=316, C=160
+2026-04-29 10:39:52,583 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:52,585 [INFO] [Detailed Summary setup.py] Tokens: P=932, C=229
+2026-04-29 10:39:55,720 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:39:55,722 [INFO] [Detailed Summary brisque.py] Tokens: P=4330, C=274
+2026-04-29 10:39:55,726 [INFO] Unified JSON and XML files created successfully.
+2026-04-29 10:39:55,727 [INFO] 
+==================================================
+INLINE COMMENT AND REPO PROCESS COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    11993
+Total Candidate Tokens: 9638
+Total Session Tokens:   35701
+==================================================
+2026-04-29 10:39:55,727 [INFO] Starting sequential graph generation...
+2026-04-29 10:39:55,727 [INFO] Building graph model for: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16
+2026-04-29 10:39:55,750 [ERROR] Sequential graph generation failed: [Errno 2] No such file or directory: 'processed-outputs/graph-files'
+2026-04-29 10:39:55,750 [ERROR] Graph step failed: [Errno 2] No such file or directory: 'processed-outputs/graph-files'
+2026-04-29 10:45:54,182 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:45:54,182 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:45:54,187 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:45:54,190 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:45:54,194 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:45:54,196 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:46:03,347 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:46:03,350 [INFO] [Documenting __init__.py] Tokens: P=45, C=221
+2026-04-29 10:46:05,429 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:46:05,432 [INFO] [Documenting __init__.py] Tokens: P=21, C=304
+2026-04-29 10:46:07,028 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:46:07,030 [INFO] [Documenting __init__.py] Tokens: P=42, C=297
+2026-04-29 10:46:07,030 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:46:07,712 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:46:07,715 [INFO] [Documenting test_brisque.py] Tokens: P=220, C=606
+2026-04-29 10:46:07,716 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:46:08,181 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:46:08,183 [INFO] [Documenting setup.py] Tokens: P=337, C=760
+2026-04-29 10:46:19,081 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:46:19,084 [INFO] [Summary brisque/tests] Tokens: P=690, C=389
+2026-04-29 10:46:26,899 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:46:26,902 [INFO] [Summary brisque/models] Tokens: P=373, C=404
+2026-04-29 10:46:38,824 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:46:38,827 [INFO] [Documenting brisque.py] Tokens: P=2364, C=4271
+2026-04-29 10:46:38,828 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:46:49,989 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:46:49,991 [INFO] [Summary brisque] Tokens: P=634, C=459
+2026-04-29 10:46:49,992 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:47:14,692 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:47:14,694 [INFO] [Summary .] Tokens: P=422, C=615
+2026-04-29 10:47:14,794 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:47:14,796 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:47:14,798 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:47:14,800 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:47:14,809 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:47:14,811 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:47:14,852 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:47:14,853 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:47:14,855 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:47:14,857 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:47:14,858 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:47:14,861 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:47:23,155 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:47:23,157 [INFO] [Detailed Summary __init__.py] Tokens: P=363, C=158
+2026-04-29 10:47:23,397 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:47:23,399 [INFO] [Detailed Summary __init__.py] Tokens: P=356, C=153
+2026-04-29 10:47:26,782 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:47:26,784 [INFO] [Detailed Summary brisque.py] Tokens: P=4330, C=274
+2026-04-29 10:47:30,729 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:47:30,731 [INFO] [Detailed Summary __init__.py] Tokens: P=280, C=192
+2026-04-29 10:47:31,095 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:47:31,097 [INFO] [Detailed Summary test_brisque.py] Tokens: P=667, C=219
+2026-04-29 10:47:32,196 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:47:32,199 [INFO] [Detailed Summary setup.py] Tokens: P=818, C=221
+2026-04-29 10:47:32,203 [INFO] Unified JSON and XML files created successfully.
+2026-04-29 10:47:32,203 [INFO] 
+==================================================
+INLINE COMMENT AND REPO PROCESS COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    11962
+Total Candidate Tokens: 9543
+Total Session Tokens:   36438
+==================================================
+2026-04-29 10:47:32,203 [INFO] Starting sequential graph generation...
+2026-04-29 10:47:32,203 [INFO] Building graph model for: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16
+2026-04-29 10:47:32,227 [ERROR] Sequential graph generation failed: name 'GRAPH_OUTPUT_DIR' is not defined
+2026-04-29 10:47:32,228 [ERROR] Graph step failed: name 'GRAPH_OUTPUT_DIR' is not defined
+2026-04-29 10:53:42,345 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:53:42,348 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:53:42,352 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:53:42,354 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:53:42,356 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:53:42,361 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:53:51,610 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:53:51,613 [INFO] [Documenting __init__.py] Tokens: P=42, C=254
+2026-04-29 10:53:51,614 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:53:56,547 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:53:56,549 [INFO] [Documenting __init__.py] Tokens: P=21, C=250
+2026-04-29 10:53:56,658 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:53:56,661 [INFO] [Documenting __init__.py] Tokens: P=45, C=229
+2026-04-29 10:53:57,517 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:53:57,520 [INFO] [Documenting test_brisque.py] Tokens: P=220, C=598
+2026-04-29 10:53:57,521 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:54:10,846 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:54:10,849 [INFO] [Summary brisque/tests] Tokens: P=706, C=461
+2026-04-29 10:54:11,977 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:54:11,980 [INFO] [Documenting setup.py] Tokens: P=337, C=800
+2026-04-29 10:54:15,735 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:54:15,737 [INFO] [Summary brisque/models] Tokens: P=361, C=353
+2026-04-29 10:54:28,979 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:54:28,983 [INFO] [Documenting brisque.py] Tokens: P=2364, C=4271
+2026-04-29 10:54:28,984 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:54:56,813 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:54:56,816 [INFO] [Summary brisque] Tokens: P=656, C=463
+2026-04-29 10:54:56,817 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:55:12,210 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:55:12,212 [INFO] [Summary .] Tokens: P=408, C=700
+2026-04-29 10:55:12,245 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:55:12,247 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:55:12,255 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:55:12,256 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:55:12,258 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:55:12,259 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:55:12,262 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:55:12,263 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:55:12,265 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:55:12,267 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:55:12,273 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 10:55:12,274 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 10:55:20,440 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:55:20,442 [INFO] [Detailed Summary __init__.py] Tokens: P=318, C=168
+2026-04-29 10:55:21,199 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:55:21,201 [INFO] [Detailed Summary test_brisque.py] Tokens: P=659, C=214
+2026-04-29 10:55:21,472 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:55:21,475 [INFO] [Detailed Summary __init__.py] Tokens: P=288, C=208
+2026-04-29 10:55:26,852 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:55:26,855 [INFO] [Detailed Summary __init__.py] Tokens: P=309, C=155
+2026-04-29 10:55:29,433 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:55:29,435 [INFO] [Detailed Summary setup.py] Tokens: P=858, C=216
+2026-04-29 10:55:35,037 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 10:55:35,039 [INFO] [Detailed Summary brisque.py] Tokens: P=4330, C=259
+2026-04-29 10:55:35,043 [INFO] Unified JSON and XML files created successfully.
+2026-04-29 10:55:35,044 [INFO] 
+==================================================
+INLINE COMMENT AND REPO PROCESS COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    11922
+Total Candidate Tokens: 9599
+Total Session Tokens:   37016
+==================================================
+2026-04-29 10:55:35,044 [INFO] Starting sequential graph generation...
+2026-04-29 10:55:35,044 [INFO] Building graph model for: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16
+2026-04-29 10:55:35,071 [INFO] Rendering graph to: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16/graph-files/graph.html
+2026-04-29 10:55:35,194 [INFO] 
+==================================================
+DOCUMENTATION & GRAPH COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    11922
+Total Candidate Tokens: 9599
+Total Session Tokens:   37016
+==================================================
+2026-04-29 12:20:09,839 [INFO] Starting LLD stream generation for brisque-0.0.16...
+2026-04-29 12:20:09,840 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 12:20:22,555 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-29 12:20:43,428 [INFO] Starting PDF conversion for brisque-0.0.16...
+2026-04-29 12:20:43,430 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 12:21:19,926 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 12:21:19,930 [ERROR] Run: pip install mmdc markdown-pdf
+2026-04-29 12:21:19,930 [INFO] 
+==================================================
+BUILD LLD + PDF COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    9245
+Total Candidate Tokens: 3276
+Total Session Tokens:   18526
+==================================================
+2026-04-29 12:22:37,208 [INFO] Starting LLD stream generation for brisque-0.0.16...
+2026-04-29 12:22:37,208 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 12:22:49,737 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:streamGenerateContent?alt=sse "HTTP/1.1 200 OK"
+2026-04-29 12:23:10,652 [INFO] Starting PDF conversion for brisque-0.0.16...
+2026-04-29 12:23:10,654 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 12:23:38,987 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 12:23:39,826 [INFO] 
+==================================================
+BUILD LLD + PDF COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    9245
+Total Candidate Tokens: 3258
+Total Session Tokens:   17096
+==================================================
+2026-04-29 16:07:31,481 [INFO] Unzipping brisque-0.0.16.zip...
+2026-04-29 16:07:31,502 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:07:31,504 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:07:31,509 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:07:31,511 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:07:31,512 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:07:31,515 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:07:40,187 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:07:40,189 [INFO] [Documenting __init__.py] Tokens: P=45, C=221
+2026-04-29 16:07:42,594 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:07:42,596 [INFO] [Documenting __init__.py] Tokens: P=21, C=225
+2026-04-29 16:07:45,201 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:07:45,203 [INFO] [Documenting __init__.py] Tokens: P=42, C=297
+2026-04-29 16:07:45,204 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:07:46,572 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:07:46,574 [INFO] [Documenting test_brisque.py] Tokens: P=220, C=598
+2026-04-29 16:07:46,575 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:07:46,876 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:07:46,878 [INFO] [Documenting setup.py] Tokens: P=337, C=760
+2026-04-29 16:07:57,385 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:07:57,387 [INFO] [Summary brisque-0.0.16/brisque/models] Tokens: P=383, C=427
+2026-04-29 16:08:03,139 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:03,141 [INFO] [Summary brisque-0.0.16/brisque/tests] Tokens: P=693, C=439
+2026-04-29 16:08:19,407 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:19,410 [INFO] [Documenting brisque.py] Tokens: P=2364, C=4271
+2026-04-29 16:08:19,410 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:31,614 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:31,617 [INFO] [Summary brisque-0.0.16/brisque] Tokens: P=656, C=461
+2026-04-29 16:08:31,618 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,269 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,271 [INFO] [Summary brisque-0.0.16] Tokens: P=434, C=720
+2026-04-29 16:08:48,318 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,319 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,320 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,323 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,324 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,324 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,325 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,328 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,329 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,329 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,331 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,332 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,337 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,340 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,343 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,344 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,346 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,347 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:48,350 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:48,357 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:56,994 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:56,995 [INFO] [Detailed Summary __init__.py] Tokens: P=284, C=148
+2026-04-29 16:08:56,999 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:57,001 [INFO] [Detailed Summary __init__.py] Tokens: P=280, C=188
+2026-04-29 16:08:57,004 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:57,005 [INFO] [Detailed Summary __init__.py] Tokens: P=288, C=196
+2026-04-29 16:08:57,012 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:57,013 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:57,026 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:08:57,027 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:08:57,083 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:57,085 [INFO] [Detailed Summary __init__.py] Tokens: P=309, C=153
+2026-04-29 16:08:57,356 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:57,358 [INFO] [Detailed Summary __init__.py] Tokens: P=356, C=153
+2026-04-29 16:08:58,376 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:58,379 [INFO] [Detailed Summary setup.py] Tokens: P=858, C=216
+2026-04-29 16:08:58,782 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:08:58,784 [INFO] [Detailed Summary setup.py] Tokens: P=818, C=238
+2026-04-29 16:09:00,908 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:09:00,911 [INFO] [Detailed Summary brisque.py] Tokens: P=4330, C=267
+2026-04-29 16:09:01,756 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:09:01,759 [INFO] [Detailed Summary brisque.py] Tokens: P=4330, C=259
+2026-04-29 16:09:04,793 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:09:04,796 [INFO] [Detailed Summary test_brisque.py] Tokens: P=659, C=194
+2026-04-29 16:09:05,413 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:09:05,415 [INFO] [Detailed Summary __init__.py] Tokens: P=318, C=168
+2026-04-29 16:09:06,277 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:09:06,279 [INFO] [Detailed Summary test_brisque.py] Tokens: P=659, C=214
+2026-04-29 16:09:06,286 [INFO] Unified JSON and XML files created successfully.
+2026-04-29 16:09:06,286 [INFO] 
+==================================================
+INLINE COMMENT AND REPO PROCESS COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    18684
+Total Candidate Tokens: 10813
+Total Session Tokens:   50515
+==================================================
+2026-04-29 16:09:06,286 [INFO] Starting sequential graph generation...
+2026-04-29 16:09:06,286 [INFO] Building graph model for: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16
+2026-04-29 16:09:06,334 [INFO] Rendering graph to: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16/graph-files/graph.html
+2026-04-29 16:09:06,459 [INFO] 
+==================================================
+DOCUMENTATION & GRAPH COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    18684
+Total Candidate Tokens: 10813
+Total Session Tokens:   50515
+==================================================
+2026-04-29 16:11:33,204 [INFO] Unzipping brisque-0.0.16.zip...
+2026-04-29 16:11:33,216 [INFO] Flattening nested directory: brisque-0.0.16
+2026-04-29 16:11:33,220 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:11:33,224 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:11:33,227 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:11:33,229 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:11:33,231 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:11:33,232 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:11:42,286 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:11:42,288 [INFO] [Documenting __init__.py] Tokens: P=42, C=254
+2026-04-29 16:11:42,289 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:11:44,382 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:11:44,384 [INFO] [Documenting __init__.py] Tokens: P=45, C=245
+2026-04-29 16:11:45,378 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:11:45,380 [INFO] [Documenting __init__.py] Tokens: P=21, C=304
+2026-04-29 16:11:48,744 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:11:48,746 [INFO] [Documenting test_brisque.py] Tokens: P=220, C=606
+2026-04-29 16:11:48,747 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:11:48,777 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:11:48,779 [INFO] [Documenting setup.py] Tokens: P=337, C=760
+2026-04-29 16:11:57,326 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:11:57,329 [INFO] [Summary brisque/models] Tokens: P=361, C=440
+2026-04-29 16:12:00,456 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:12:00,458 [INFO] [Summary brisque/tests] Tokens: P=690, C=424
+2026-04-29 16:12:18,356 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:12:18,359 [INFO] [Documenting brisque.py] Tokens: P=2364, C=4271
+2026-04-29 16:12:18,360 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:12:31,369 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:12:31,371 [INFO] [Summary brisque] Tokens: P=665, C=496
+2026-04-29 16:12:31,372 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:12:46,523 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:12:46,525 [INFO] [Summary .] Tokens: P=425, C=675
+2026-04-29 16:12:46,639 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:12:46,640 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:12:46,650 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:12:46,651 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:12:46,653 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:12:46,654 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:12:46,701 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:12:46,703 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:12:46,703 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:12:46,706 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:countTokens "HTTP/1.1 200 OK"
+2026-04-29 16:12:46,708 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:12:46,711 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-29 16:12:55,442 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:12:55,444 [INFO] [Detailed Summary __init__.py] Tokens: P=304, C=203
+2026-04-29 16:12:55,720 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:12:55,722 [INFO] [Detailed Summary test_brisque.py] Tokens: P=667, C=190
+2026-04-29 16:12:56,785 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:12:56,787 [INFO] [Detailed Summary setup.py] Tokens: P=818, C=243
+2026-04-29 16:12:57,452 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:12:57,455 [INFO] [Detailed Summary __init__.py] Tokens: P=363, C=152
+2026-04-29 16:12:58,567 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:12:58,569 [INFO] [Detailed Summary brisque.py] Tokens: P=4330, C=274
+2026-04-29 16:13:01,238 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-29 16:13:01,240 [INFO] [Detailed Summary __init__.py] Tokens: P=318, C=156
+2026-04-29 16:13:01,244 [INFO] Unified JSON and XML files created successfully.
+2026-04-29 16:13:01,244 [INFO] 
+==================================================
+INLINE COMMENT AND REPO PROCESS COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    11970
+Total Candidate Tokens: 9693
+Total Session Tokens:   36714
+==================================================
+2026-04-29 16:13:01,244 [INFO] Starting sequential graph generation...
+2026-04-29 16:13:01,244 [INFO] Building graph model for: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16
+2026-04-29 16:13:01,272 [INFO] Rendering graph to: /home/jupyter/dev/sd/processed-outputs/brisque-0.0.16/graph-files/graph.html
+2026-04-29 16:13:01,396 [INFO] 
+==================================================
+DOCUMENTATION & GRAPH COMPLETED: brisque-0.0.16
+Total Prompt Tokens:    11970
+Total Candidate Tokens: 9693
+Total Session Tokens:   36714
+==================================================
+2026-04-30 09:02:20,470 [INFO] Unzipping bottle-master.zip...
+2026-04-30 09:02:20,522 [INFO] Flattening nested directory: bottle-master
+2026-04-30 09:02:20,525 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:20,528 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:20,533 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:20,535 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:20,536 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:20,541 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:20,544 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:20,546 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:40,801 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:02:40,803 [INFO] [Documenting test_html_helper.py] Tokens: P=204, C=606
+2026-04-30 09:02:40,804 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:41,631 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:02:41,634 [INFO] [Documenting test_mdict.py] Tokens: P=624, C=1108
+2026-04-30 09:02:41,635 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:41,979 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:02:41,982 [INFO] [Documenting test_mako.py] Tokens: P=599, C=1228
+2026-04-30 09:02:41,983 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:43,758 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:02:43,760 [INFO] [Documenting conf.py] Tokens: P=309, C=956
+2026-04-30 09:02:43,761 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:51,587 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:02:51,589 [INFO] [Documenting test_outputfilter.py] Tokens: P=1836, C=2873
+2026-04-30 09:02:51,590 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:54,712 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:02:54,715 [INFO] [Documenting test_fileupload.py] Tokens: P=770, C=1682
+2026-04-30 09:02:54,716 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:02:56,026 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:02:56,029 [INFO] [Documenting __init__.py] Tokens: P=77, C=343
+2026-04-30 09:02:56,029 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:07,036 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:07,039 [INFO] [Documenting test_router.py] Tokens: P=2084, C=3396
+2026-04-30 09:03:07,040 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:08,466 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:08,468 [INFO] [Documenting test_resources.py] Tokens: P=949, C=1632
+2026-04-30 09:03:08,469 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:16,090 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:16,093 [INFO] [Documenting tools.py] Tokens: P=1790, C=3392
+2026-04-30 09:03:16,094 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:19,240 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:19,243 [INFO] [Documenting test_contextlocals.py] Tokens: P=358, C=970
+2026-04-30 09:03:19,243 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:19,762 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:19,764 [INFO] [Documenting test_route.py] Tokens: P=1209, C=2280
+2026-04-30 09:03:19,765 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:22,978 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:22,981 [INFO] [Documenting test_exc.py] Tokens: P=323, C=832
+2026-04-30 09:03:22,982 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:28,694 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:28,696 [INFO] [Documenting test_sendfile.py] Tokens: P=2130, C=3368
+2026-04-30 09:03:28,698 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:28,731 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:28,734 [INFO] [Documenting example_settings.py] Tokens: P=42, C=128
+2026-04-30 09:03:28,734 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:29,344 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:29,346 [INFO] [Documenting test_importhook.py] Tokens: P=361, C=975
+2026-04-30 09:03:29,347 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:39,847 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:39,849 [INFO] [Documenting test_app.py] Tokens: P=146, C=429
+2026-04-30 09:03:39,850 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:43,099 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:43,102 [INFO] [Documenting test_oorouting.py] Tokens: P=297, C=781
+2026-04-30 09:03:43,103 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:03:50,873 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:03:50,875 [INFO] [Documenting test_jinja2.py] Tokens: P=789, C=1385
+2026-04-30 09:03:50,878 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:04:01,847 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:01,852 [INFO] [Documenting test_config.py] Tokens: P=2123, C=3159
+2026-04-30 09:04:01,853 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:04:07,816 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:07,818 [INFO] [Summary test/views] Tokens: P=219, C=548
+2026-04-30 09:04:07,819 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:04:09,934 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:09,936 [INFO] [Documenting test_securecookies.py] Tokens: P=568, C=1340
+2026-04-30 09:04:09,937 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:04:12,410 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:12,413 [INFO] [Documenting test_auth.py] Tokens: P=110, C=339
+2026-04-30 09:04:12,414 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:04:18,438 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:18,441 [INFO] [Documenting test_plugins.py] Tokens: P=2292, C=3341
+2026-04-30 09:04:18,861 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:18,863 [INFO] [Documenting test_formsdict.py] Tokens: P=155, C=386
+2026-04-30 09:04:18,864 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:04:29,955 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:29,958 [INFO] [Documenting test_stpl.py] Tokens: P=4240, C=5475
+2026-04-30 09:04:31,612 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:31,614 [INFO] [Summary docs/plugins] Tokens: P=119, C=433
+2026-04-30 09:04:45,487 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:45,490 [INFO] [Documenting test_mount.py] Tokens: P=1384, C=2426
+2026-04-30 09:04:56,419 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:04:56,424 [INFO] [Documenting test_environ.py] Tokens: P=11733, C=13482
+2026-04-30 09:05:22,820 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:05:22,824 [INFO] [Documenting test_multipart.py] Tokens: P=20482, C=21676
+2026-04-30 09:05:27,488 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:05:27,492 [INFO] [Documenting test_wsgi.py] Tokens: P=5270, C=6801
+2026-04-30 09:05:27,493 [INFO] AFC is enabled with max remote calls: 10.
+2026-04-30 09:05:42,258 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:05:42,270 [INFO] [Documenting bottle.py] Tokens: P=38500, C=41909
+2026-04-30 09:05:55,785 [INFO] HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/vf-grp-aib-dev-hk06-sbx-alpha/locations/global/publishers/google/models/gemini-3.1-pro-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-30 09:05:55,788 [INFO] [Summary test] Tokens: P=8094, C=1156
+2026-05-03 08:11:11,459 [ERROR] Form data requires "python-multipart" to be installed. 
+You can install "python-multipart" with: 
+
+pip install python-multipart
+
+2026-05-03 10:51:07,607 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 10:51:07,608 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 10:51:07,608 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 10:51:07,608 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 10:51:12,617 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 10:51:12,617 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:15:21,614 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:15:21,614 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:15:45,440 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:15:45,441 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:40:01,475 [INFO] STARTING TECH DEBT ANALYSIS: a
+2026-05-03 11:40:01,475 [ERROR] Analysis failed: Unified data missing at /processed-outputs/a/unified_full_data.json
+2026-05-03 11:40:01,476 [INFO] STARTING TECH DEBT ANALYSIS: a
+2026-05-03 11:40:01,476 [ERROR] Analysis failed: Unified data missing at /processed-outputs/a/unified_full_data.json
+2026-05-03 11:41:23,680 [INFO] Chat request for a | Mode: medium
+2026-05-03 11:41:23,680 [ERROR] Context load failed: [Errno 2] No such file or directory: '/processed-outputs/a/graphv3/GRAPH_REPORT.md'
+2026-05-03 11:41:40,431 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:41:40,431 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:41:40,432 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:41:40,432 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:43:15,202 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:43:15,202 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:43:15,203 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:43:15,203 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:49:07,508 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:49:07,508 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:49:07,509 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:49:07,509 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:52:38,270 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:52:38,270 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:55:08,810 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:55:08,810 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:55:08,811 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:55:08,812 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:55:57,861 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:55:57,861 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:55:59,520 [INFO] Chat request for bak | Mode: medium
+2026-05-03 11:55:59,521 [ERROR] Context load failed: [Errno 2] No such file or directory: '/processed-outputs/bak/graphv3/GRAPH_REPORT.md'
+2026-05-03 11:58:13,856 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:58:13,857 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
+2026-05-03 11:58:13,857 [INFO] STARTING TECH DEBT ANALYSIS: bak
+2026-05-03 11:58:13,857 [ERROR] Analysis failed: Unified data missing at /processed-outputs/bak/unified_full_data.json
