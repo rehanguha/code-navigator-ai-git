@@ -35,11 +35,11 @@ const TopBar = ({ onToggleChat, onToggleExplorer }: TopBarProps) => {
   return (
     <div style={{
       height: '52px',
-      margin: theme === 'dark' ? '8px 8px 0 8px' : '0',
-      borderRadius: theme === 'dark' ? '14px' : '0',
+      margin: '0',
+      borderRadius: '0',
       backgroundColor: 'var(--bg-panel)',
-      borderBottom: theme === 'dark' ? '1px solid var(--border-color)' : '1px solid var(--border-color)',
-      boxShadow: theme === 'dark' ? 'var(--shadow-md)' : 'none',
+      borderBottom: '1px solid var(--border-color)',
+      boxShadow: 'none',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'space-between',
@@ -97,14 +97,14 @@ const TopBar = ({ onToggleChat, onToggleExplorer }: TopBarProps) => {
       <div style={{ flex: 1, maxWidth: '360px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
         <div style={{
           width: '100%', display: 'flex',
-          backgroundColor: theme === 'dark' ? 'rgba(255,255,255,0.04)' : 'var(--bg-main)',
-          border: `1px solid ${theme === 'dark' ? 'var(--border-color)' : 'var(--border-color-strong)'}`,
+          backgroundColor: 'var(--bg-main)',
+          border: '1px solid var(--border-color)',
           borderRadius: '8px', padding: '6px 12px',
           alignItems: 'center', gap: '8px',
           transition: 'border-color 0.15s ease, background-color 0.15s ease',
         }}
         onFocus={(e) => e.currentTarget.style.borderColor = 'var(--accent-color)'}
-        onBlur={(e) => e.currentTarget.style.borderColor = theme === 'dark' ? 'var(--border-color)' : 'var(--border-color-strong)'}
+        onBlur={(e) => e.currentTarget.style.borderColor = 'var(--border-color)'}
         >
           <Search size={14} style={{ color: 'var(--text-secondary)', flexShrink: 0 }} />
           <input
@@ -114,10 +114,10 @@ const TopBar = ({ onToggleChat, onToggleExplorer }: TopBarProps) => {
           />
           <kbd style={{
             fontSize: '10px', fontWeight: 600,
-            color: theme === 'dark' ? 'var(--text-secondary)' : 'var(--text-secondary)',
+            color: 'var(--text-secondary)',
             padding: '1px 5px', borderRadius: '4px',
-            backgroundColor: theme === 'dark' ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.06)',
-            border: `1px solid ${theme === 'dark' ? 'var(--border-color)' : 'var(--border-color-strong)'}`,
+            backgroundColor: 'rgba(128,128,128,0.08)',
+            border: '1px solid var(--border-color)',
             fontFamily: 'var(--font-sans)',
           }}>⌘K</kbd>
         </div>
