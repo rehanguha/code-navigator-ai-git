@@ -1,5 +1,7 @@
 import { createContext, useContext, useState, useRef, useCallback, useEffect, type ReactNode } from 'react';
+import type { FileNode } from '../types';
 import { apiService } from '../services/api';
+import { useFiles } from './FileContext';
 
 type RepoContextType = {
   repoName: string | null;
@@ -19,6 +21,7 @@ export function RepoProvider({ children }: { children: ReactNode }) {
   const [isUploaded, setIsUploaded] = useState(false);
   const [status, setStatus] = useState<'connected' | 'disconnected' | 'checking'>('disconnected');
   const statusCheckRef = useRef(false);
+  const { setFileTree, setProcessedFileTree } = useFiles();
 
   const doCheckStatus = useCallback(async () => {
     if (statusCheckRef.current) return;
@@ -43,6 +46,33 @@ export function RepoProvider({ children }: { children: ReactNode }) {
     const interval = setInterval(doCheckStatus, 30000);
     return () => clearInterval(interval);
   }, [doCheckStatus]);
+
+  // Fetch file trees when repoName changes
+  useEffect(() => {
+    if (!repoName) {
+      setFileTree(null);
+      setProcessedFileTree(null);
+      return;
+    }
+
+    const fetchTrees = async () => {
+      try {
+        const data = await apiService.getFileTree(repoName);
+        const convertToTree = (node: any): FileNode => ({
+          name: node.name,
+          path: node.path,
+          type: node.type,
+          children: node.children?.map(convertToTree),
+        });
+        if (data.input_tree) setFileTree(convertToTree(data.input_tree));
+        if (data.processed_tree) setProcessedFileTree(convertToTree(data.processed_tree));
+      } catch (e) {
+        console.error('Failed to fetch file trees:', e);
+      }
+    };
+
+    fetchTrees();
+  }, [repoName, setFileTree, setProcessedFileTree]);
 
   const setRepoName = useCallback((name: string, uploaded = false) => {
     setRepoNameState(name);

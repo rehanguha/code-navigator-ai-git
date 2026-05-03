@@ -21,7 +21,7 @@ const FileContext = createContext<FileContextType | undefined>(undefined);
 export const FileProvider = ({ children }: { children: ReactNode }) => {
   const [fileTree, setFileTree] = useState<FileNode | null>(null);
   const [processedFileTree, setProcessedFileTree] = useState<FileNode | null>(null);
-  const [viewMode, setViewMode] = useState<'input' | 'processed'>('input');
+  const [viewMode, setViewMode] = useState<'input' | 'processed'>('processed');
   const [openFiles, setOpenFiles] = useState<FileNode[]>([]);
   const [activeFile, setActiveFile] = useState<FileNode | null>(null);
 
